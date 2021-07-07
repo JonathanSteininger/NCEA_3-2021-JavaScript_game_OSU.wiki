@@ -1,0 +1,3 @@
+The game i am making is a simple rythem game where you have to press beats at the right time on screen. they will apear in rythem with the song and watch map will have its own style and song. There will be special beats where the player will have to perform a drag / follow, it will begin once the player clicks it or if the player took to long it will begin automatic.
+
+I will design a separate script to create maps with simple controls. 
